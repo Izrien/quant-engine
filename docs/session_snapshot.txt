@@ -1,0 +1,24 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.5, pytest-9.0.3, pluggy-1.6.0 -- E:\quant-engine\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\quant-engine
+configfile: pyproject.toml
+collecting ... collected 14 items
+
+tests/test_fred.py::TestFredClientFetch::test_fetch_returns_correct_shape_and_column PASSED [  7%]
+tests/test_fred.py::TestFredClientFetch::test_fetch_raises_value_error_on_non_200 PASSED [ 14%]
+tests/test_fred.py::TestFredClientFetch::test_fetch_raises_connection_error_on_network_failure PASSED [ 21%]
+tests/test_fred.py::TestFredClientFetch::test_fetch_coerces_dot_to_nan PASSED [ 28%]
+tests/test_fred.py::TestFredClientFetch::test_empty_api_key_raises PASSED [ 35%]
+tests/test_fred.py::TestFredClientMacroPanel::test_fetch_macro_panel_returns_all_five_columns PASSED [ 42%]
+tests/test_fred.py::TestFredClientMacroPanel::test_fetch_macro_panel_ffill_removes_nans PASSED [ 50%]
+tests/test_fred.py::TestFredClientMacroPanel::test_macro_series_constant_has_five_entries PASSED [ 57%]
+tests/test_pipeline.py::TestFeaturePipeline::test_basic_output_shape PASSED [ 64%]
+tests/test_pipeline.py::TestFeaturePipeline::test_no_nans_after_dropna PASSED [ 71%]
+tests/test_pipeline.py::TestFeaturePipeline::test_missing_close_raises PASSED [ 78%]
+tests/test_pipeline.py::TestFeaturePipeline::test_extra_signal_columns_included PASSED [ 85%]
+tests/test_pipeline.py::TestFeaturePipeline::test_no_ohlcv_except_close PASSED [ 92%]
+tests/test_pipeline.py::TestFeaturePipeline::test_index_preserved PASSED [100%]
+
+============================= 14 passed in 0.99s ==============================
+Last session: fred.py complete. Next: glassnode.py (priority 3)
